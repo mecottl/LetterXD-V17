@@ -1,0 +1,41 @@
+:host{
+  display:block;
+  text-align:center;
+}
+
+.modal-card{
+  width:200px;
+  margin:auto;
+  border-radius:10px;
+  overflow:hidden;
+  background:#2f3e4c;
+  transition: transform 0.18s, box-shadow 0.22s;
+}
+
+.modal-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(0,0,0,0.55), 0 0 18px 4px rgba(90,109,128,0.26);
+}
+
+.modal-card img{
+  width:100%;
+  display:block;
+  aspect-ratio:2/3;
+  object-fit:cover;
+}
+
+.modal-title{
+  margin:0;
+  padding:10px;
+  font-size:16px;
+  background:#5a6d80;
+  color:white;
+}
+
+.modal-info{
+  margin-top:20px;
+}
+
+.modal-info p{
+  margin:6px 0;
+}

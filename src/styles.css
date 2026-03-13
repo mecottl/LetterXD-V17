@@ -1,1 +1,80 @@
-/* You can add global styles to this file, and also import other style files */
+:root{
+  --bg: #202830;
+  --text: #ffffff;
+  --green: #00E054;
+  --green-neon: rgba(0,224,84,0.45);
+  --orange: #ff8000;
+  --orange-neon: rgba(255,128,0,0.40);
+  --input-bg: #3B4D5E;
+  --card-accent: #445566;
+}
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+h1,h2,h3{
+  margin:0;
+}
+
+button{
+  background:var(--green);
+  color:var(--text);
+  border:none;
+  padding:8px 16px;
+  cursor:pointer;
+  border-radius:4px;
+  font-weight:bold;
+  margin: auto 20px;
+  transition: background 160ms ease, box-shadow 200ms ease, transform 140ms ease;
+}
+
+button:hover{
+  background:#26da6b;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45), 0 0 18px 4px var(--green-neon);
+}
+
+.btn-firstpage{
+  background-color: var(--orange);
+  width: 300px;
+  transition: background 160ms ease, box-shadow 200ms ease, transform 140ms ease;
+}
+.btn-firstpage:hover{
+  background-color: #ff9933;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45), 0 0 18px 4px var(--orange-neon);
+}
+
+input{
+  padding:10px;
+  border-radius:30px;
+  border:none;
+  outline:none;
+  width:300px;
+  font-size:16px;
+  background-color: var(--input-bg);
+  border: 1px #414D5E solid;
+  color: var(--text);
+  transition: background 160ms ease, box-shadow 200ms ease, color 160ms ease;
+}
+
+input:focus{
+  background-color:var(--text);
+  color: var(--input-bg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45), 0 0 14px 3px rgba(255,255,255,0.06);
+}
+
+input::placeholder{
+    color: #d3d3d3;
+}
+
+.movie-dialog .mat-dialog-container{
+  background:#445566;
+  border-radius:12px;
+  padding:30px;
+  color:white;
+}

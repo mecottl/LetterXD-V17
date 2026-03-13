@@ -1,0 +1,41 @@
+.card{
+  width:200px;
+  cursor:pointer;
+  transition: transform 0.2s, box-shadow 0.22s;
+  margin:0;
+
+  display:flex;
+  flex-direction:column;
+
+  background:#2f3e4c;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.card:hover{
+  transform:scale(1.05);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.55), 0 0 18px 3px rgba(68,85,102,0.38);
+}
+
+.card img{
+  width:100%;
+  aspect-ratio: 2/3;
+  object-fit:cover;
+  display:block;
+}
+
+.card h3{
+  font-size:14px;
+  text-align:center;
+
+  padding:10px;
+  margin:0;
+
+  background:#445566;
+  color:white;
+  transition: text-shadow 200ms ease, box-shadow 200ms ease;
+}
+
+.card:hover h3{
+  text-shadow: 0 4px 18px rgba(255,255,255,0.06);
+}
